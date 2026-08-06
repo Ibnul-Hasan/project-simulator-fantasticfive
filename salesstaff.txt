@@ -1,0 +1,20 @@
+SALES STAFF FUNCTIONAL REQUIREMENTS
+
+1.  Register account.
+2.  Login.
+3.  Search medicines.
+4.  Create a new sale.
+5.  Search and add medicines to cart.
+6.  Remove medicines from cart.
+7.  Enter customer information.
+8.  Checkout.
+9.  Select payment method.
+10. Generate invoice.
+11. Print invoice.
+12. Automatically update stock after sale.
+13. View sales history.
+14. View transaction history.
+15. View and edit profile.
+16. Change profile picture.
+17. Change password.
+18. Logout.
